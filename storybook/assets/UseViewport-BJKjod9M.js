@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{a as t,t as n}from"./src-BGH9pehq.js";function r(){return{isPhone:t(`(max-width: 640px)`),isCompact:t(`(max-height: 630px)`),isMinimal:t(`(max-height: 490px)`)}}function i(){return(i=e((()=>{n()})))()}export{r as n,i as t};
