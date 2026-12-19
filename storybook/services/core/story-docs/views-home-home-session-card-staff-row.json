@@ -1,0 +1,77 @@
+{
+  "components": {
+    "views-home-home-session-card-staff-row": {
+      "id": "views-home-home-session-card-staff-row",
+      "name": "HomeSessionCardStaffRow",
+      "path": "../web/src/views/home/HomeSessionCardStaffRow.stories.tsx",
+      "import": "import { HomeSessionCardStaffRow } from './HomeSessionCardStaffRow';",
+      "stories": {
+        "views-home-home-session-card-staff-row--treble": {
+          "id": "views-home-home-session-card-staff-row--treble",
+          "name": "Treble",
+          "snippet": "const Treble = () => (\n  <HomeSessionCardStaffRow onStaffChange={() => {}} staff=\"treble\" />\n);",
+          "template": [
+            "const Treble = () => (\n  <HomeSessionCardStaffRow",
+            {
+              "kind": "attr",
+              "arg": "onStaffChange",
+              "text": " onStaffChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onStaffChange",
+                "staff"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "views-home-home-session-card-staff-row--bass": {
+          "id": "views-home-home-session-card-staff-row--bass",
+          "name": "Bass",
+          "snippet": "const Bass = () => (\n  <HomeSessionCardStaffRow onStaffChange={() => {}} staff=\"bass\" />\n);",
+          "template": [
+            "const Bass = () => (\n  <HomeSessionCardStaffRow",
+            {
+              "kind": "attr",
+              "arg": "onStaffChange",
+              "text": " onStaffChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"bass\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onStaffChange",
+                "staff"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

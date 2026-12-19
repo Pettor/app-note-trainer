@@ -1,0 +1,98 @@
+{
+  "components": {
+    "actions-language-selector": {
+      "id": "actions-language-selector",
+      "path": "../web/src/components/actions/language-selector/LanguageSelector.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LanguageSelector",
+        "exportName": "LanguageSelector",
+        "filePath": "../web/src/components/actions/language-selector/LanguageSelector.tsx",
+        "props": {
+          "mode": {
+            "name": "mode",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"en\" | \"sv\"",
+              "value": [
+                {
+                  "value": "\"en\""
+                },
+                {
+                  "value": "\"sv\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LanguageSelectorProps",
+              "fileName": "../web/src/components/actions/language-selector/LanguageSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LanguageSelectorProps",
+                "fileName": "../web/src/components/actions/language-selector/LanguageSelector.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(mode: LocaleMode) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LanguageSelectorProps",
+              "fileName": "../web/src/components/actions/language-selector/LanguageSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LanguageSelectorProps",
+                "fileName": "../web/src/components/actions/language-selector/LanguageSelector.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"en\" | \"sv\"",
+            "name": "enum",
+            "value": [
+              "en",
+              "sv"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"en\" | \"sv\""
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(mode: LocaleMode) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(mode: LocaleMode) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

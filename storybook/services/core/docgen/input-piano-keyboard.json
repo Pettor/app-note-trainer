@@ -1,0 +1,217 @@
+{
+  "components": {
+    "input-piano-keyboard": {
+      "id": "input-piano-keyboard",
+      "path": "../web/src/components/input/piano-keyboard/PianoKeyboard.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PianoKeyboard",
+        "exportName": "PianoKeyboard",
+        "filePath": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx",
+        "props": {
+          "onKeyPress": {
+            "name": "onKeyPress",
+            "required": false,
+            "type": {
+              "name": "(key: PianoKeyData) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PianoKeyboardProps",
+              "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PianoKeyboardProps",
+                "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+              }
+            ]
+          },
+          "highlightedKey": {
+            "name": "highlightedKey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Highlight a specific key in the brand colour, e.g. \"C4\" or \"F#5\"",
+            "defaultValue": null,
+            "parent": {
+              "name": "PianoKeyboardProps",
+              "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PianoKeyboardProps",
+                "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+              }
+            ]
+          },
+          "correctKey": {
+            "name": "correctKey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Highlight the correct key in green (used in the score miss-review view)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PianoKeyboardProps",
+              "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PianoKeyboardProps",
+                "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+              }
+            ]
+          },
+          "wrongKey": {
+            "name": "wrongKey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Highlight the wrong key in red (used in the score miss-review view)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PianoKeyboardProps",
+              "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PianoKeyboardProps",
+                "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+              }
+            ]
+          },
+          "readonly": {
+            "name": "readonly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When true, pointer events are disabled — keyboard is display-only",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PianoKeyboardProps",
+              "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PianoKeyboardProps",
+                "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PianoKeyboardProps",
+              "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PianoKeyboardProps",
+                "fileName": "../web/src/components/input/piano-keyboard/PianoKeyboard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onKeyPress": {
+          "name": "onKeyPress",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: PianoKeyData) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: PianoKeyData) => void"
+            }
+          }
+        },
+        "highlightedKey": {
+          "name": "highlightedKey",
+          "description": "Highlight a specific key in the brand colour, e.g. \"C4\" or \"F#5\"",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "correctKey": {
+          "name": "correctKey",
+          "description": "Highlight the correct key in green (used in the score miss-review view)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "wrongKey": {
+          "name": "wrongKey",
+          "description": "Highlight the wrong key in red (used in the score miss-review view)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "readonly": {
+          "name": "readonly",
+          "description": "When true, pointer events are disabled — keyboard is display-only",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

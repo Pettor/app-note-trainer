@@ -1,0 +1,109 @@
+{
+  "components": {
+    "actions-language-selector": {
+      "id": "actions-language-selector",
+      "name": "Component",
+      "path": "../web/src/components/actions/language-selector/LanguageSelector.stories.tsx",
+      "import": "import { LanguageSelector as Component } from './LanguageSelector';",
+      "stories": {
+        "actions-language-selector--english": {
+          "id": "actions-language-selector--english",
+          "name": "English",
+          "snippet": "const English = () => (\n  <Component mode=\"en\" onSelect={(mode) => console.log(\"onSelect\", mode)} />\n);",
+          "template": [
+            "const English = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"en\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"onSelect\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-language-selector--swedish": {
+          "id": "actions-language-selector--swedish",
+          "name": "Swedish",
+          "snippet": "const Swedish = () => (\n  <Component mode=\"sv\" onSelect={(mode) => console.log(\"onSelect\", mode)} />\n);",
+          "template": [
+            "const Swedish = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"sv\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"onSelect\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-language-selector--select-swedish": {
+          "id": "actions-language-selector--select-swedish",
+          "name": "Select Swedish",
+          "snippet": "const SelectSwedish = () => (\n  <Component mode=\"en\" onSelect={(mode) => console.log(\"onSelect\", mode)} />\n);",
+          "template": [
+            "const SelectSwedish = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"en\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"onSelect\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

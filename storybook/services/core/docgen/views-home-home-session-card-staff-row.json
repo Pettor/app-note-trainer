@@ -1,0 +1,98 @@
+{
+  "components": {
+    "views-home-home-session-card-staff-row": {
+      "id": "views-home-home-session-card-staff-row",
+      "path": "../web/src/views/home/HomeSessionCardStaffRow.stories.tsx",
+      "name": "HomeSessionCardStaffRow",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCardStaffRow",
+        "exportName": "HomeSessionCardStaffRow",
+        "filePath": "../web/src/views/home/HomeSessionCardStaffRow.tsx",
+        "props": {
+          "staff": {
+            "name": "staff",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"treble\" | \"bass\"",
+              "value": [
+                {
+                  "value": "\"treble\""
+                },
+                {
+                  "value": "\"bass\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardStaffRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardStaffRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardStaffRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardStaffRow.tsx"
+              }
+            ]
+          },
+          "onStaffChange": {
+            "name": "onStaffChange",
+            "required": true,
+            "type": {
+              "name": "(value: Staff) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardStaffRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardStaffRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardStaffRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardStaffRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "staff": {
+          "name": "staff",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"treble\" | \"bass\"",
+            "name": "enum",
+            "value": [
+              "treble",
+              "bass"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"treble\" | \"bass\""
+            }
+          }
+        },
+        "onStaffChange": {
+          "name": "onStaffChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: Staff) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: Staff) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

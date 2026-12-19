@@ -1,0 +1,109 @@
+{
+  "components": {
+    "views-home-home-session-card-note-range-row": {
+      "id": "views-home-home-session-card-note-range-row",
+      "name": "Component",
+      "path": "../web/src/views/home/HomeSessionCardNoteRangeRow.stories.tsx",
+      "import": "import { HomeSessionCardNoteRangeRow as Component } from './HomeSessionCardNoteRangeRow';",
+      "stories": {
+        "views-home-home-session-card-note-range-row--default": {
+          "id": "views-home-home-session-card-note-range-row--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component noteRange=\"wide\" onNoteRangeChange={() => {}} />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "noteRange",
+              "text": " noteRange=\"wide\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNoteRangeChange",
+              "text": " onNoteRangeChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "noteRange",
+                "onNoteRangeChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "views-home-home-session-card-note-range-row--narrow": {
+          "id": "views-home-home-session-card-note-range-row--narrow",
+          "name": "Narrow",
+          "snippet": "const Narrow = () => (\n  <Component noteRange=\"narrow\" onNoteRangeChange={() => {}} />\n);",
+          "template": [
+            "const Narrow = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "noteRange",
+              "text": " noteRange=\"narrow\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNoteRangeChange",
+              "text": " onNoteRangeChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "noteRange",
+                "onNoteRangeChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "views-home-home-session-card-note-range-row--extended": {
+          "id": "views-home-home-session-card-note-range-row--extended",
+          "name": "Extended",
+          "snippet": "const Extended = () => (\n  <Component noteRange=\"extended\" onNoteRangeChange={() => {}} />\n);",
+          "template": [
+            "const Extended = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "noteRange",
+              "text": " noteRange=\"extended\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNoteRangeChange",
+              "text": " onNoteRangeChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "noteRange",
+                "onNoteRangeChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
