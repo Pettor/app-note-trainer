@@ -1,0 +1,313 @@
+{
+  "components": {
+    "views-home-home-session-card-accidentals-row": {
+      "id": "views-home-home-session-card-accidentals-row",
+      "name": "HomeSessionCardAccidentalsRow",
+      "path": "../web/src/views/home/HomeSessionCardAccidentalsRow.stories.tsx",
+      "import": "import { HomeSessionCardAccidentalsRow } from './HomeSessionCardAccidentalsRow';",
+      "stories": {
+        "views-home-home-session-card-accidentals-row--off": {
+          "id": "views-home-home-session-card-accidentals-row--off",
+          "name": "Off",
+          "snippet": "const Off = () => (\n  <HomeSessionCardAccidentalsRow\n    onSharpsChange={() => {}}\n    onGuessScaleFirstChange={() => {}}\n    onNaturalsChange={() => {}}\n    sharps={false}\n    guessScaleFirst={false}\n    naturals={false}\n  />\n);",
+          "template": [
+            "const Off = () => (\n  <HomeSessionCardAccidentalsRow",
+            {
+              "kind": "attr",
+              "arg": "onSharpsChange",
+              "text": "\n    onSharpsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuessScaleFirstChange",
+              "text": "\n    onGuessScaleFirstChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNaturalsChange",
+              "text": "\n    onNaturalsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sharps",
+              "text": "\n    sharps={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessScaleFirst",
+              "text": "\n    guessScaleFirst={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "naturals",
+              "text": "\n    naturals={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSharpsChange",
+                "onGuessScaleFirstChange",
+                "onNaturalsChange",
+                "sharps",
+                "guessScaleFirst",
+                "naturals"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-accidentals-row--on-default": {
+          "id": "views-home-home-session-card-accidentals-row--on-default",
+          "name": "On Default",
+          "snippet": "const OnDefault = () => (\n  <HomeSessionCardAccidentalsRow\n    onSharpsChange={() => {}}\n    onGuessScaleFirstChange={() => {}}\n    onNaturalsChange={() => {}}\n    sharps\n    guessScaleFirst={false}\n    naturals={false}\n  />\n);",
+          "template": [
+            "const OnDefault = () => (\n  <HomeSessionCardAccidentalsRow",
+            {
+              "kind": "attr",
+              "arg": "onSharpsChange",
+              "text": "\n    onSharpsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuessScaleFirstChange",
+              "text": "\n    onGuessScaleFirstChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNaturalsChange",
+              "text": "\n    onNaturalsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sharps",
+              "text": "\n    sharps",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessScaleFirst",
+              "text": "\n    guessScaleFirst={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "naturals",
+              "text": "\n    naturals={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSharpsChange",
+                "onGuessScaleFirstChange",
+                "onNaturalsChange",
+                "sharps",
+                "guessScaleFirst",
+                "naturals"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-accidentals-row--on-with-guess-scale": {
+          "id": "views-home-home-session-card-accidentals-row--on-with-guess-scale",
+          "name": "On With Guess Scale",
+          "snippet": "const OnWithGuessScale = () => (\n  <HomeSessionCardAccidentalsRow\n    onSharpsChange={() => {}}\n    onGuessScaleFirstChange={() => {}}\n    onNaturalsChange={() => {}}\n    sharps\n    guessScaleFirst\n    naturals={false}\n  />\n);",
+          "template": [
+            "const OnWithGuessScale = () => (\n  <HomeSessionCardAccidentalsRow",
+            {
+              "kind": "attr",
+              "arg": "onSharpsChange",
+              "text": "\n    onSharpsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuessScaleFirstChange",
+              "text": "\n    onGuessScaleFirstChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNaturalsChange",
+              "text": "\n    onNaturalsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sharps",
+              "text": "\n    sharps",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessScaleFirst",
+              "text": "\n    guessScaleFirst",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "naturals",
+              "text": "\n    naturals={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSharpsChange",
+                "onGuessScaleFirstChange",
+                "onNaturalsChange",
+                "sharps",
+                "guessScaleFirst",
+                "naturals"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-accidentals-row--on-with-naturals": {
+          "id": "views-home-home-session-card-accidentals-row--on-with-naturals",
+          "name": "On With Naturals",
+          "snippet": "const OnWithNaturals = () => (\n  <HomeSessionCardAccidentalsRow\n    onSharpsChange={() => {}}\n    onGuessScaleFirstChange={() => {}}\n    onNaturalsChange={() => {}}\n    sharps\n    guessScaleFirst={false}\n    naturals\n  />\n);",
+          "template": [
+            "const OnWithNaturals = () => (\n  <HomeSessionCardAccidentalsRow",
+            {
+              "kind": "attr",
+              "arg": "onSharpsChange",
+              "text": "\n    onSharpsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuessScaleFirstChange",
+              "text": "\n    onGuessScaleFirstChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNaturalsChange",
+              "text": "\n    onNaturalsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sharps",
+              "text": "\n    sharps",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessScaleFirst",
+              "text": "\n    guessScaleFirst={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "naturals",
+              "text": "\n    naturals",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSharpsChange",
+                "onGuessScaleFirstChange",
+                "onNaturalsChange",
+                "sharps",
+                "guessScaleFirst",
+                "naturals"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-accidentals-row--on-full": {
+          "id": "views-home-home-session-card-accidentals-row--on-full",
+          "name": "On Full",
+          "snippet": "const OnFull = () => (\n  <HomeSessionCardAccidentalsRow\n    onSharpsChange={() => {}}\n    onGuessScaleFirstChange={() => {}}\n    onNaturalsChange={() => {}}\n    sharps\n    guessScaleFirst\n    naturals\n  />\n);",
+          "template": [
+            "const OnFull = () => (\n  <HomeSessionCardAccidentalsRow",
+            {
+              "kind": "attr",
+              "arg": "onSharpsChange",
+              "text": "\n    onSharpsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuessScaleFirstChange",
+              "text": "\n    onGuessScaleFirstChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onNaturalsChange",
+              "text": "\n    onNaturalsChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sharps",
+              "text": "\n    sharps",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessScaleFirst",
+              "text": "\n    guessScaleFirst",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "naturals",
+              "text": "\n    naturals",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSharpsChange",
+                "onGuessScaleFirstChange",
+                "onNaturalsChange",
+                "sharps",
+                "guessScaleFirst",
+                "naturals"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

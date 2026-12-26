@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{R as t}from"./iframe-BkAkuYwt.js";import{gt as n,h as r,ht as i,m as a}from"./compose-h1YcLvq-.js";function o(e,t,n,r){let o=a(n),c=n==null;(0,s.useEffect)(()=>{if(!(c||e.current==null))return i(e.current,t,o,r)},[e,t,r,c])}var s;function c(){return(c=e((()=>{n(),r(),s=t()})))()}export{c as n,o as t};

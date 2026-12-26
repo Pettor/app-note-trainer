@@ -1,0 +1,214 @@
+{
+  "components": {
+    "views-home-home-session-card-accidentals-row": {
+      "id": "views-home-home-session-card-accidentals-row",
+      "path": "../web/src/views/home/HomeSessionCardAccidentalsRow.stories.tsx",
+      "name": "HomeSessionCardAccidentalsRow",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCardAccidentalsRow",
+        "exportName": "HomeSessionCardAccidentalsRow",
+        "filePath": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx",
+        "props": {
+          "sharps": {
+            "name": "sharps",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardAccidentalsRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardAccidentalsRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+              }
+            ]
+          },
+          "guessScaleFirst": {
+            "name": "guessScaleFirst",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardAccidentalsRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardAccidentalsRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+              }
+            ]
+          },
+          "naturals": {
+            "name": "naturals",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardAccidentalsRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardAccidentalsRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+              }
+            ]
+          },
+          "onSharpsChange": {
+            "name": "onSharpsChange",
+            "required": true,
+            "type": {
+              "name": "(value: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardAccidentalsRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardAccidentalsRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+              }
+            ]
+          },
+          "onGuessScaleFirstChange": {
+            "name": "onGuessScaleFirstChange",
+            "required": true,
+            "type": {
+              "name": "(value: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardAccidentalsRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardAccidentalsRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+              }
+            ]
+          },
+          "onNaturalsChange": {
+            "name": "onNaturalsChange",
+            "required": true,
+            "type": {
+              "name": "(value: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardAccidentalsRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardAccidentalsRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardAccidentalsRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "sharps": {
+          "name": "sharps",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "guessScaleFirst": {
+          "name": "guessScaleFirst",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "naturals": {
+          "name": "naturals",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onSharpsChange": {
+          "name": "onSharpsChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: boolean) => void"
+            }
+          }
+        },
+        "onGuessScaleFirstChange": {
+          "name": "onGuessScaleFirstChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: boolean) => void"
+            }
+          }
+        },
+        "onNaturalsChange": {
+          "name": "onNaturalsChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: boolean) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

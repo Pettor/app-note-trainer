@@ -1,0 +1,379 @@
+{
+  "components": {
+    "views-home-home-session-card-summary": {
+      "id": "views-home-home-session-card-summary",
+      "path": "../web/src/views/home/HomeSessionCardSummary.stories.tsx",
+      "name": "HomeSessionCardSummary",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCardSummary",
+        "exportName": "HomeSessionCardSummary",
+        "filePath": "../web/src/views/home/HomeSessionCardSummary.tsx",
+        "props": {
+          "staff": {
+            "name": "staff",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"treble\" | \"bass\"",
+              "value": [
+                {
+                  "value": "\"treble\""
+                },
+                {
+                  "value": "\"bass\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "noteRange": {
+            "name": "noteRange",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"narrow\" | \"standard\" | \"wide\" | \"extended\"",
+              "value": [
+                {
+                  "value": "\"narrow\""
+                },
+                {
+                  "value": "\"standard\""
+                },
+                {
+                  "value": "\"wide\""
+                },
+                {
+                  "value": "\"extended\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "ledgerLines": {
+            "name": "ledgerLines",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "ledgerDepth": {
+            "name": "ledgerDepth",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 3",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "3"
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "sharps": {
+            "name": "sharps",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "naturals": {
+            "name": "naturals",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "timerEnabled": {
+            "name": "timerEnabled",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "duration": {
+            "name": "duration",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "3 | 5 | 8 | 12",
+              "value": [
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "8"
+                },
+                {
+                  "value": "12"
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          },
+          "guessScaleFirst": {
+            "name": "guessScaleFirst",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardSummaryProps",
+              "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardSummaryProps",
+                "fileName": "../web/src/views/home/HomeSessionCardSummary.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "staff": {
+          "name": "staff",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"treble\" | \"bass\"",
+            "name": "enum",
+            "value": [
+              "treble",
+              "bass"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"treble\" | \"bass\""
+            }
+          }
+        },
+        "noteRange": {
+          "name": "noteRange",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"narrow\" | \"standard\" | \"wide\" | \"extended\"",
+            "name": "enum",
+            "value": [
+              "narrow",
+              "standard",
+              "wide",
+              "extended"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"narrow\" | \"standard\" | \"wide\" | \"extended\""
+            }
+          }
+        },
+        "ledgerLines": {
+          "name": "ledgerLines",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "ledgerDepth": {
+          "name": "ledgerDepth",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "1 | 3",
+            "name": "enum",
+            "value": [
+              1,
+              3
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 3"
+            }
+          }
+        },
+        "sharps": {
+          "name": "sharps",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "naturals": {
+          "name": "naturals",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "timerEnabled": {
+          "name": "timerEnabled",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "duration": {
+          "name": "duration",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "3 | 5 | 8 | 12",
+            "name": "enum",
+            "value": [
+              3,
+              5,
+              8,
+              12
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "3 | 5 | 8 | 12"
+            }
+          }
+        },
+        "guessScaleFirst": {
+          "name": "guessScaleFirst",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

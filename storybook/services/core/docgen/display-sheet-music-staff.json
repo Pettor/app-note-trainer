@@ -1,0 +1,234 @@
+{
+  "components": {
+    "display-sheet-music-staff": {
+      "id": "display-sheet-music-staff",
+      "path": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SheetMusicStaff",
+        "exportName": "SheetMusicStaff",
+        "filePath": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx",
+        "props": {
+          "staff": {
+            "name": "staff",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"treble\" | \"bass\"",
+              "value": [
+                {
+                  "value": "\"treble\""
+                },
+                {
+                  "value": "\"bass\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SheetMusicStaffProps",
+              "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SheetMusicStaffProps",
+                "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+              }
+            ]
+          },
+          "notes": {
+            "name": "notes",
+            "required": false,
+            "type": {
+              "name": "StaffNoteData[]",
+              "element": {
+                "name": "StaffNoteData"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SheetMusicStaffProps",
+              "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SheetMusicStaffProps",
+                "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+              }
+            ]
+          },
+          "keySignature": {
+            "name": "keySignature",
+            "required": false,
+            "type": {
+              "name": "KeySignatureInfo"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SheetMusicStaffProps",
+              "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SheetMusicStaffProps",
+                "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SheetMusicStaffProps",
+              "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SheetMusicStaffProps",
+                "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+              }
+            ]
+          },
+          "minSlot": {
+            "name": "minSlot",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Fixed slot bounds for the viewBox — prevents layout shift when notes change.\nWhen omitted, bounds are auto-detected from the notes array each render.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SheetMusicStaffProps",
+              "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SheetMusicStaffProps",
+                "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+              }
+            ]
+          },
+          "maxSlot": {
+            "name": "maxSlot",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SheetMusicStaffProps",
+              "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SheetMusicStaffProps",
+                "fileName": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "staff": {
+          "name": "staff",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"treble\" | \"bass\"",
+            "name": "enum",
+            "value": [
+              "treble",
+              "bass"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"treble\" | \"bass\""
+            }
+          }
+        },
+        "notes": {
+          "name": "notes",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "StaffNoteData[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "StaffNoteData"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "StaffNoteData[]"
+            }
+          }
+        },
+        "keySignature": {
+          "name": "keySignature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeySignatureInfo"
+          },
+          "table": {
+            "type": {
+              "summary": "KeySignatureInfo"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "minSlot": {
+          "name": "minSlot",
+          "description": "Fixed slot bounds for the viewBox — prevents layout shift when notes change.\nWhen omitted, bounds are auto-detected from the notes array each render.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "maxSlot": {
+          "name": "maxSlot",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

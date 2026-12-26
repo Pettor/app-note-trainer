@@ -1,0 +1,85 @@
+{
+  "components": {
+    "navigation-navbar-content": {
+      "id": "navigation-navbar-content",
+      "name": "Component",
+      "path": "../web/src/components/navigation/navbar-content/NavbarContent.stories.tsx",
+      "import": "import { NavbarContent as Component } from './NavbarContent';",
+      "stories": {
+        "navigation-navbar-content--responsive": {
+          "id": "navigation-navbar-content--responsive",
+          "name": "Responsive",
+          "snippet": "const Responsive = () => <Component />;",
+          "template": [
+            "const Responsive = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        },
+        "navigation-navbar-content--desktop": {
+          "id": "navigation-navbar-content--desktop",
+          "name": "Desktop",
+          "snippet": "const Desktop = () => <Component />;",
+          "template": [
+            "const Desktop = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        },
+        "navigation-navbar-content--phone": {
+          "id": "navigation-navbar-content--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        },
+        "navigation-navbar-content--interaction": {
+          "id": "navigation-navbar-content--interaction",
+          "name": "Interaction",
+          "snippet": "const Interaction = () => <Component />;",
+          "template": [
+            "const Interaction = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

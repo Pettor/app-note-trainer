@@ -1,0 +1,106 @@
+{
+  "components": {
+    "views-home-home-session-card-note-range-row": {
+      "id": "views-home-home-session-card-note-range-row",
+      "path": "../web/src/views/home/HomeSessionCardNoteRangeRow.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCardNoteRangeRow",
+        "exportName": "HomeSessionCardNoteRangeRow",
+        "filePath": "../web/src/views/home/HomeSessionCardNoteRangeRow.tsx",
+        "props": {
+          "noteRange": {
+            "name": "noteRange",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"narrow\" | \"standard\" | \"wide\" | \"extended\"",
+              "value": [
+                {
+                  "value": "\"narrow\""
+                },
+                {
+                  "value": "\"standard\""
+                },
+                {
+                  "value": "\"wide\""
+                },
+                {
+                  "value": "\"extended\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardNoteRangeRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardNoteRangeRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardNoteRangeRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardNoteRangeRow.tsx"
+              }
+            ]
+          },
+          "onNoteRangeChange": {
+            "name": "onNoteRangeChange",
+            "required": true,
+            "type": {
+              "name": "(value: NoteRange) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardNoteRangeRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardNoteRangeRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardNoteRangeRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardNoteRangeRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "noteRange": {
+          "name": "noteRange",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"narrow\" | \"standard\" | \"wide\" | \"extended\"",
+            "name": "enum",
+            "value": [
+              "narrow",
+              "standard",
+              "wide",
+              "extended"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"narrow\" | \"standard\" | \"wide\" | \"extended\""
+            }
+          }
+        },
+        "onNoteRangeChange": {
+          "name": "onNoteRangeChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: NoteRange) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: NoteRange) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

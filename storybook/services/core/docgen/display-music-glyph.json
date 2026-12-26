@@ -1,0 +1,191 @@
+{
+  "components": {
+    "display-music-glyph": {
+      "id": "display-music-glyph",
+      "path": "../web/src/components/display/music-glyph/MusicGlyph.stories.tsx",
+      "name": "MusicGlyph",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MusicGlyph",
+        "exportName": "MusicGlyph",
+        "filePath": "../web/src/components/display/music-glyph/MusicGlyph.tsx",
+        "props": {
+          "glyph": {
+            "name": "glyph",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"accidentalFlat\" | \"accidentalNatural\" | \"accidentalSharp\" | \"fClef\" | \"gClef\" | \"noteheadBlack\" | \"noteheadHalf\" | \"noteheadWhole\"",
+              "value": [
+                {
+                  "value": "\"accidentalFlat\""
+                },
+                {
+                  "value": "\"accidentalNatural\""
+                },
+                {
+                  "value": "\"accidentalSharp\""
+                },
+                {
+                  "value": "\"fClef\""
+                },
+                {
+                  "value": "\"gClef\""
+                },
+                {
+                  "value": "\"noteheadBlack\""
+                },
+                {
+                  "value": "\"noteheadHalf\""
+                },
+                {
+                  "value": "\"noteheadWhole\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MusicGlyphProps",
+              "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MusicGlyphProps",
+                "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "64"
+            },
+            "parent": {
+              "name": "MusicGlyphProps",
+              "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MusicGlyphProps",
+                "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MusicGlyphProps",
+              "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MusicGlyphProps",
+                "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MusicGlyphProps",
+              "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MusicGlyphProps",
+                "fileName": "../web/src/components/display/music-glyph/MusicGlyph.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "glyph": {
+          "name": "glyph",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"accidentalFlat\" | \"accidentalNatural\" | \"accidentalSharp\" | \"fClef\" | \"gClef\" | \"noteheadBlack\" | \"noteheadHalf\" | \"noteheadWhole\"",
+            "name": "enum",
+            "value": [
+              "accidentalFlat",
+              "accidentalNatural",
+              "accidentalSharp",
+              "fClef",
+              "gClef",
+              "noteheadBlack",
+              "noteheadHalf",
+              "noteheadWhole"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"accidentalFlat\" | \"accidentalNatural\" | \"accidentalSharp\" | \"fClef\" | \"gClef\" | \"noteheadBlack\" | \"noteheadHalf\" | \"noteheadWhole\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "64"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        }
+      }
+    }
+  }
+}

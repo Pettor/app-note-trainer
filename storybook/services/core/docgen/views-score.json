@@ -1,0 +1,460 @@
+{
+  "components": {
+    "views-score": {
+      "id": "views-score",
+      "path": "../web/src/views/score/ScoreView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ScoreView",
+        "exportName": "ScoreView",
+        "filePath": "../web/src/views/score/ScoreView.tsx",
+        "props": {
+          "staff": {
+            "name": "staff",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"treble\" | \"bass\"",
+              "value": [
+                {
+                  "value": "\"treble\""
+                },
+                {
+                  "value": "\"bass\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "keyName": {
+            "name": "keyName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "scaleType": {
+            "name": "scaleType",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "keySignature": {
+            "name": "keySignature",
+            "required": true,
+            "type": {
+              "name": "KeySignatureInfo"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "totalNotes": {
+            "name": "totalNotes",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "correctCount": {
+            "name": "correctCount",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "misses": {
+            "name": "misses",
+            "required": true,
+            "type": {
+              "name": "MissRecord[]",
+              "element": {
+                "name": "MissRecord"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "totalTime": {
+            "name": "totalTime",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "fastestCorrect": {
+            "name": "fastestCorrect",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "minSlot": {
+            "name": "minSlot",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "maxSlot": {
+            "name": "maxSlot",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "onExit": {
+            "name": "onExit",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          },
+          "onPlayAgain": {
+            "name": "onPlayAgain",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScoreViewProps",
+              "fileName": "../web/src/views/score/ScoreView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ScoreViewProps",
+                "fileName": "../web/src/views/score/ScoreView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "staff": {
+          "name": "staff",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"treble\" | \"bass\"",
+            "name": "enum",
+            "value": [
+              "treble",
+              "bass"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"treble\" | \"bass\""
+            }
+          }
+        },
+        "keyName": {
+          "name": "keyName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "scaleType": {
+          "name": "scaleType",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "keySignature": {
+          "name": "keySignature",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "KeySignatureInfo"
+          },
+          "table": {
+            "type": {
+              "summary": "KeySignatureInfo"
+            }
+          }
+        },
+        "totalNotes": {
+          "name": "totalNotes",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "correctCount": {
+          "name": "correctCount",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "misses": {
+          "name": "misses",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "MissRecord[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MissRecord"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MissRecord[]"
+            }
+          }
+        },
+        "totalTime": {
+          "name": "totalTime",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "fastestCorrect": {
+          "name": "fastestCorrect",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "minSlot": {
+          "name": "minSlot",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "maxSlot": {
+          "name": "maxSlot",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onExit": {
+          "name": "onExit",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onPlayAgain": {
+          "name": "onPlayAgain",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

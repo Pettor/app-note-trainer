@@ -1,0 +1,151 @@
+{
+  "components": {
+    "views-home-home-session-card-ledger-row": {
+      "id": "views-home-home-session-card-ledger-row",
+      "name": "Component",
+      "path": "../web/src/views/home/HomeSessionCardLedgerRow.stories.tsx",
+      "import": "import { HomeSessionCardLedgerRow as Component } from './HomeSessionCardLedgerRow';",
+      "stories": {
+        "views-home-home-session-card-ledger-row--default": {
+          "id": "views-home-home-session-card-ledger-row--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    ledgerLines\n    ledgerDepth={1}\n    onLedgerLinesChange={() => {}}\n    onLedgerDepthChange={() => {}}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "ledgerLines",
+              "text": "\n    ledgerLines",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ledgerDepth",
+              "text": "\n    ledgerDepth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLedgerLinesChange",
+              "text": "\n    onLedgerLinesChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLedgerDepthChange",
+              "text": "\n    onLedgerDepthChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "ledgerLines",
+                "ledgerDepth",
+                "onLedgerLinesChange",
+                "onLedgerDepthChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-ledger-row--off": {
+          "id": "views-home-home-session-card-ledger-row--off",
+          "name": "Off",
+          "snippet": "const Off = () => (\n  <Component\n    ledgerLines={false}\n    ledgerDepth={1}\n    onLedgerLinesChange={() => {}}\n    onLedgerDepthChange={() => {}}\n  />\n);",
+          "template": [
+            "const Off = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "ledgerLines",
+              "text": "\n    ledgerLines={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ledgerDepth",
+              "text": "\n    ledgerDepth={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLedgerLinesChange",
+              "text": "\n    onLedgerLinesChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLedgerDepthChange",
+              "text": "\n    onLedgerDepthChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "ledgerLines",
+                "ledgerDepth",
+                "onLedgerLinesChange",
+                "onLedgerDepthChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-ledger-row--deep-lines": {
+          "id": "views-home-home-session-card-ledger-row--deep-lines",
+          "name": "Deep Lines",
+          "snippet": "const DeepLines = () => (\n  <Component\n    ledgerLines\n    ledgerDepth={3}\n    onLedgerLinesChange={() => {}}\n    onLedgerDepthChange={() => {}}\n  />\n);",
+          "template": [
+            "const DeepLines = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "ledgerLines",
+              "text": "\n    ledgerLines",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ledgerDepth",
+              "text": "\n    ledgerDepth={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLedgerLinesChange",
+              "text": "\n    onLedgerLinesChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLedgerDepthChange",
+              "text": "\n    onLedgerDepthChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "ledgerLines",
+                "ledgerDepth",
+                "onLedgerLinesChange",
+                "onLedgerDepthChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
