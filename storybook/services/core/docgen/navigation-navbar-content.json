@@ -1,0 +1,52 @@
+{
+  "components": {
+    "navigation-navbar-content": {
+      "id": "navigation-navbar-content",
+      "path": "../web/src/components/navigation/navbar-content/NavbarContent.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NavbarContent",
+        "exportName": "NavbarContent",
+        "filePath": "../web/src/components/navigation/navbar-content/NavbarContent.tsx",
+        "props": {
+          "onSettings": {
+            "name": "onSettings",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarContentProps",
+              "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarContentProps",
+                "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onSettings": {
+          "name": "onSettings",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

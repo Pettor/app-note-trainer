@@ -1,0 +1,922 @@
+{
+  "components": {
+    "views-practice": {
+      "id": "views-practice",
+      "name": "Component",
+      "path": "../web/src/views/practice/PracticeView.stories.tsx",
+      "import": "import { PracticeView as Component } from './PracticeView';\nimport { DEFAULT_PRACTICE_SETTINGS } from '~/core/practice-settings/PracticeSettings';",
+      "stories": {
+        "views-practice--fullscreen": {
+          "id": "views-practice--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => (\n  <Component\n    settings={DEFAULT_PRACTICE_SETTINGS}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"G\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    currentNote={{ slot: 4, type: \"quarter\", active: true }}\n  />\n);",
+          "template": [
+            "const Fullscreen = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={DEFAULT_PRACTICE_SETTINGS}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentNote",
+              "text": "\n    currentNote={{ slot: 4, type: \"quarter\", active: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "currentNote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-practice--phone": {
+          "id": "views-practice--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    settings={DEFAULT_PRACTICE_SETTINGS}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"G\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    currentNote={{ slot: 2, type: \"quarter\", active: true }}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={DEFAULT_PRACTICE_SETTINGS}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentNote",
+              "text": "\n    currentNote={{ slot: 2, type: \"quarter\", active: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "currentNote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-practice--with-timer": {
+          "id": "views-practice--with-timer",
+          "name": "With Timer",
+          "snippet": "const WithTimer = () => (\n  <Component\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 5,\n      guessScaleFirst: false,\n    }}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"G\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    currentNote={{ slot: 6, type: \"quarter\", active: true }}\n  />\n);",
+          "template": [
+            "const WithTimer = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 5,\n      guessScaleFirst: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentNote",
+              "text": "\n    currentNote={{ slot: 6, type: \"quarter\", active: true }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "currentNote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-practice--countdown": {
+          "id": "views-practice--countdown",
+          "name": "Countdown",
+          "snippet": "const Countdown = () => (\n  <Component\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 5,\n      guessScaleFirst: false,\n    }}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"G\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    countdown={3}\n  />\n);",
+          "template": [
+            "const Countdown = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 5,\n      guessScaleFirst: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "countdown",
+              "text": "\n    countdown={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "countdown"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-practice--paused": {
+          "id": "views-practice--paused",
+          "name": "Paused",
+          "snippet": "const Paused = () => (\n  <Component\n    settings={DEFAULT_PRACTICE_SETTINGS}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"G\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    isPaused\n    currentNote={{ slot: 4, type: \"quarter\" }}\n  />\n);",
+          "template": [
+            "const Paused = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={DEFAULT_PRACTICE_SETTINGS}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isPaused",
+              "text": "\n    isPaused",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentNote",
+              "text": "\n    currentNote={{ slot: 4, type: \"quarter\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "isPaused",
+                "currentNote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-practice--bass": {
+          "id": "views-practice--bass",
+          "name": "Bass",
+          "snippet": "const Bass = () => (\n  <Component\n    settings={{\n      difficulty: \"medium\",\n      staff: \"bass\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 8,\n      guessScaleFirst: false,\n    }}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"F\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    currentNote={{ slot: 3, type: \"quarter\" }}\n  />\n);",
+          "template": [
+            "const Bass = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={{\n      difficulty: \"medium\",\n      staff: \"bass\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 8,\n      guessScaleFirst: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"F\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentNote",
+              "text": "\n    currentNote={{ slot: 3, type: \"quarter\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "currentNote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-practice--guess-scale": {
+          "id": "views-practice--guess-scale",
+          "name": "Guess Scale",
+          "snippet": "const GuessScale = () => (\n  <Component\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 8,\n      guessScaleFirst: true,\n    }}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"G\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    keySignature={{ type: \"sharp\", count: 1 }}\n    hideScaleInfo\n    scale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}\n    scaleChoices={[\n      gMajor,\n      { root: \"E\", mode: \"minor\", sharpenedSteps: [\"F\"], flattenedSteps: [] },\n      { root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] },\n      { root: \"A\", mode: \"major\", sharpenedSteps: [\"F\", \"C\", \"G\"], flattenedSteps: [] },\n    ]}\n    guessedScale={null}\n    currentNote={null}\n    countdown={null}\n  />\n);",
+          "template": [
+            "const GuessScale = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 8,\n      guessScaleFirst: true,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideScaleInfo",
+              "text": "\n    hideScaleInfo",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scale",
+              "text": "\n    scale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleChoices",
+              "text": "\n    scaleChoices={[\n      gMajor,\n      { root: \"E\", mode: \"minor\", sharpenedSteps: [\"F\"], flattenedSteps: [] },\n      { root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] },\n      { root: \"A\", mode: \"major\", sharpenedSteps: [\"F\", \"C\", \"G\"], flattenedSteps: [] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessedScale",
+              "text": "\n    guessedScale={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentNote",
+              "text": "\n    currentNote={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "countdown",
+              "text": "\n    countdown={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "keySignature",
+                "hideScaleInfo",
+                "scale",
+                "scaleChoices",
+                "guessedScale",
+                "currentNote",
+                "countdown"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `gMajor` could not be resolved statically."
+        },
+        "views-practice--guess-scale-result": {
+          "id": "views-practice--guess-scale-result",
+          "name": "Guess Scale Result",
+          "snippet": "const GuessScaleResult = () => (\n  <Component\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 8,\n      guessScaleFirst: true,\n    }}\n    onKeyPress={() => {}}\n    onPause={() => {}}\n    onExit={() => {}}\n    keyName=\"G\"\n    scaleType=\"major\"\n    remaining={3.4}\n    notesCompleted={7}\n    totalNotes={25}\n    correctCount={6}\n    wrongCount={1}\n    keySignature={{ type: \"sharp\", count: 1 }}\n    hideScaleInfo\n    scale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}\n    scaleChoices={[\n      gMajor,\n      { root: \"E\", mode: \"minor\", sharpenedSteps: [\"F\"], flattenedSteps: [] },\n      { root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] },\n      { root: \"A\", mode: \"major\", sharpenedSteps: [\"F\", \"C\", \"G\"], flattenedSteps: [] },\n    ]}\n    guessedScale={{ root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] }}\n    currentNote={null}\n    countdown={null}\n  />\n);",
+          "template": [
+            "const GuessScaleResult = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "settings",
+              "text": "\n    settings={{\n      difficulty: \"medium\",\n      staff: \"treble\",\n      noteRange: \"standard\",\n      ledgerLines: true,\n      ledgerDepth: 1,\n      sharps: true,\n      naturals: false,\n      timerEnabled: true,\n      duration: 8,\n      guessScaleFirst: true,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": "\n    onKeyPress={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPause",
+              "text": "\n    onPause={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "remaining",
+              "text": "\n    remaining={3.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notesCompleted",
+              "text": "\n    notesCompleted={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "wrongCount",
+              "text": "\n    wrongCount={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideScaleInfo",
+              "text": "\n    hideScaleInfo",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scale",
+              "text": "\n    scale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleChoices",
+              "text": "\n    scaleChoices={[\n      gMajor,\n      { root: \"E\", mode: \"minor\", sharpenedSteps: [\"F\"], flattenedSteps: [] },\n      { root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] },\n      { root: \"A\", mode: \"major\", sharpenedSteps: [\"F\", \"C\", \"G\"], flattenedSteps: [] },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessedScale",
+              "text": "\n    guessedScale={{ root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currentNote",
+              "text": "\n    currentNote={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "countdown",
+              "text": "\n    countdown={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "settings",
+                "onKeyPress",
+                "onPause",
+                "onExit",
+                "keyName",
+                "scaleType",
+                "remaining",
+                "notesCompleted",
+                "totalNotes",
+                "correctCount",
+                "wrongCount",
+                "keySignature",
+                "hideScaleInfo",
+                "scale",
+                "scaleChoices",
+                "guessedScale",
+                "currentNote",
+                "countdown"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `gMajor` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

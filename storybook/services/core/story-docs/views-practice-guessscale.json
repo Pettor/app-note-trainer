@@ -1,0 +1,154 @@
+{
+  "components": {
+    "views-practice-guessscale": {
+      "id": "views-practice-guessscale",
+      "name": "Component",
+      "path": "../web/src/views/practice/PracticeGuessScale.stories.tsx",
+      "import": "import { PracticeGuessScale as Component } from './PracticeGuessScale';",
+      "stories": {
+        "views-practice-guessscale--guessing": {
+          "id": "views-practice-guessscale--guessing",
+          "name": "Guessing",
+          "snippet": "const Guessing = () => (\n  <Component\n    choices={[gMajor, eminor, dMajor, aMajor]}\n    correctScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}\n    guessedScale={null}\n    onGuess={() => {}}\n  />\n);",
+          "template": [
+            "const Guessing = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "choices",
+              "text": "\n    choices={[gMajor, eminor, dMajor, aMajor]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctScale",
+              "text": "\n    correctScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessedScale",
+              "text": "\n    guessedScale={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuess",
+              "text": "\n    onGuess={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "choices",
+                "correctScale",
+                "guessedScale",
+                "onGuess"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `gMajor`, `eminor`, `dMajor`, `aMajor` could not be resolved statically."
+        },
+        "views-practice-guessscale--result-correct": {
+          "id": "views-practice-guessscale--result-correct",
+          "name": "Result Correct",
+          "snippet": "const ResultCorrect = () => (\n  <Component\n    choices={[gMajor, eminor, dMajor, aMajor]}\n    correctScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}\n    guessedScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}\n    onGuess={() => {}}\n  />\n);",
+          "template": [
+            "const ResultCorrect = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "choices",
+              "text": "\n    choices={[gMajor, eminor, dMajor, aMajor]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctScale",
+              "text": "\n    correctScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessedScale",
+              "text": "\n    guessedScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuess",
+              "text": "\n    onGuess={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "choices",
+                "correctScale",
+                "guessedScale",
+                "onGuess"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `gMajor`, `eminor`, `dMajor`, `aMajor` could not be resolved statically."
+        },
+        "views-practice-guessscale--result-wrong": {
+          "id": "views-practice-guessscale--result-wrong",
+          "name": "Result Wrong",
+          "snippet": "const ResultWrong = () => (\n  <Component\n    choices={[gMajor, eminor, dMajor, aMajor]}\n    correctScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}\n    guessedScale={{ root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] }}\n    onGuess={() => {}}\n  />\n);",
+          "template": [
+            "const ResultWrong = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "choices",
+              "text": "\n    choices={[gMajor, eminor, dMajor, aMajor]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctScale",
+              "text": "\n    correctScale={{ root: \"G\", mode: \"major\", sharpenedSteps: [\"F\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "guessedScale",
+              "text": "\n    guessedScale={{ root: \"D\", mode: \"major\", sharpenedSteps: [\"F\", \"C\"], flattenedSteps: [] }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onGuess",
+              "text": "\n    onGuess={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "choices",
+                "correctScale",
+                "guessedScale",
+                "onGuess"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `gMajor`, `eminor`, `dMajor`, `aMajor` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

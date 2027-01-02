@@ -1,0 +1,158 @@
+{
+  "components": {
+    "views-practice-guessscale": {
+      "id": "views-practice-guessscale",
+      "path": "../web/src/views/practice/PracticeGuessScale.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PracticeGuessScale",
+        "exportName": "PracticeGuessScale",
+        "filePath": "../web/src/views/practice/PracticeGuessScale.tsx",
+        "props": {
+          "choices": {
+            "name": "choices",
+            "required": true,
+            "type": {
+              "name": "Scale[]",
+              "element": {
+                "name": "Scale"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeGuessScaleProps",
+              "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeGuessScaleProps",
+                "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+              }
+            ]
+          },
+          "correctScale": {
+            "name": "correctScale",
+            "required": true,
+            "type": {
+              "name": "Scale"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeGuessScaleProps",
+              "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeGuessScaleProps",
+                "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+              }
+            ]
+          },
+          "guessedScale": {
+            "name": "guessedScale",
+            "required": true,
+            "type": {
+              "name": "Scale | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeGuessScaleProps",
+              "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeGuessScaleProps",
+                "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+              }
+            ]
+          },
+          "onGuess": {
+            "name": "onGuess",
+            "required": true,
+            "type": {
+              "name": "(scale: Scale) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeGuessScaleProps",
+              "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeGuessScaleProps",
+                "fileName": "../web/src/views/practice/PracticeGuessScale.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "choices": {
+          "name": "choices",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Scale[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Scale"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Scale[]"
+            }
+          }
+        },
+        "correctScale": {
+          "name": "correctScale",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Scale"
+          },
+          "table": {
+            "type": {
+              "summary": "Scale"
+            }
+          }
+        },
+        "guessedScale": {
+          "name": "guessedScale",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Scale | null"
+          },
+          "table": {
+            "type": {
+              "summary": "Scale | null"
+            }
+          }
+        },
+        "onGuess": {
+          "name": "onGuess",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(scale: Scale) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(scale: Scale) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

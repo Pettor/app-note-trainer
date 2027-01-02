@@ -1,0 +1,171 @@
+{
+  "components": {
+    "views-home-home-session-card-timer-row": {
+      "id": "views-home-home-session-card-timer-row",
+      "path": "../web/src/views/home/HomeSessionCardTimerRow.stories.tsx",
+      "name": "HomeSessionCardTimerRow",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCardTimerRow",
+        "exportName": "HomeSessionCardTimerRow",
+        "filePath": "../web/src/views/home/HomeSessionCardTimerRow.tsx",
+        "props": {
+          "timerEnabled": {
+            "name": "timerEnabled",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardTimerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardTimerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+              }
+            ]
+          },
+          "duration": {
+            "name": "duration",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "3 | 5 | 8 | 12",
+              "value": [
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "8"
+                },
+                {
+                  "value": "12"
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardTimerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardTimerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+              }
+            ]
+          },
+          "onTimerChange": {
+            "name": "onTimerChange",
+            "required": true,
+            "type": {
+              "name": "(value: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardTimerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardTimerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+              }
+            ]
+          },
+          "onDurationChange": {
+            "name": "onDurationChange",
+            "required": true,
+            "type": {
+              "name": "(value: Duration) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardTimerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardTimerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardTimerRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "timerEnabled": {
+          "name": "timerEnabled",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "duration": {
+          "name": "duration",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "3 | 5 | 8 | 12",
+            "name": "enum",
+            "value": [
+              3,
+              5,
+              8,
+              12
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "3 | 5 | 8 | 12"
+            }
+          }
+        },
+        "onTimerChange": {
+          "name": "onTimerChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: boolean) => void"
+            }
+          }
+        },
+        "onDurationChange": {
+          "name": "onDurationChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: Duration) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: Duration) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

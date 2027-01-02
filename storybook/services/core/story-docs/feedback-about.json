@@ -1,0 +1,45 @@
+{
+  "components": {
+    "feedback-about": {
+      "id": "feedback-about",
+      "name": "Component",
+      "path": "../web/src/components/feedback/about-details/AboutDetails.stories.tsx",
+      "import": "import { AboutDetails as Component } from './AboutDetails';",
+      "stories": {
+        "feedback-about--details": {
+          "id": "feedback-about--details",
+          "name": "Details",
+          "snippet": "const Details = () => <Component appName=\"Note Trainer\" appVersion=\"1.0.0\" />;",
+          "template": [
+            "const Details = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": " appName=\"Note Trainer\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appVersion",
+              "text": " appVersion=\"1.0.0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "appVersion"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

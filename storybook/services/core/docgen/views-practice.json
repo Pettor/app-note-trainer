@@ -1,0 +1,761 @@
+{
+  "components": {
+    "views-practice": {
+      "id": "views-practice",
+      "path": "../web/src/views/practice/PracticeView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PracticeView",
+        "exportName": "PracticeView",
+        "filePath": "../web/src/views/practice/PracticeView.tsx",
+        "props": {
+          "settings": {
+            "name": "settings",
+            "required": true,
+            "type": {
+              "name": "PracticeSettings"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "onKeyPress": {
+            "name": "onKeyPress",
+            "required": true,
+            "type": {
+              "name": "(key: PianoKeyData) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "onPause": {
+            "name": "onPause",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "onExit": {
+            "name": "onExit",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "isPaused": {
+            "name": "isPaused",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "keyName": {
+            "name": "keyName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"C\""
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "scaleType": {
+            "name": "scaleType",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"major\""
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "keySignature": {
+            "name": "keySignature",
+            "required": false,
+            "type": {
+              "name": "KeySignatureInfo"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "remaining": {
+            "name": "remaining",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "settings.duration"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "notesCompleted": {
+            "name": "notesCompleted",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "totalNotes": {
+            "name": "totalNotes",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "20"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "correctCount": {
+            "name": "correctCount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "wrongCount": {
+            "name": "wrongCount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "countdown": {
+            "name": "countdown",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "currentNote": {
+            "name": "currentNote",
+            "required": false,
+            "type": {
+              "name": "StaffNoteData | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "scale": {
+            "name": "scale",
+            "required": false,
+            "type": {
+              "name": "Scale"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "scaleChoices": {
+            "name": "scaleChoices",
+            "required": false,
+            "type": {
+              "name": "Scale[]",
+              "element": {
+                "name": "Scale"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "guessedScale": {
+            "name": "guessedScale",
+            "required": false,
+            "type": {
+              "name": "Scale | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "scaleGuessCorrect": {
+            "name": "scaleGuessCorrect",
+            "required": false,
+            "type": {
+              "name": "boolean | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "onScaleGuess": {
+            "name": "onScaleGuess",
+            "required": false,
+            "type": {
+              "name": "(scale: Scale) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          },
+          "hideScaleInfo": {
+            "name": "hideScaleInfo",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PracticeViewProps",
+              "fileName": "../web/src/views/practice/PracticeView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PracticeViewProps",
+                "fileName": "../web/src/views/practice/PracticeView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "settings": {
+          "name": "settings",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PracticeSettings"
+          },
+          "table": {
+            "type": {
+              "summary": "PracticeSettings"
+            }
+          }
+        },
+        "onKeyPress": {
+          "name": "onKeyPress",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(key: PianoKeyData) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: PianoKeyData) => void"
+            }
+          }
+        },
+        "onPause": {
+          "name": "onPause",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onExit": {
+          "name": "onExit",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "isPaused": {
+          "name": "isPaused",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "keyName": {
+          "name": "keyName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"C\""
+            }
+          }
+        },
+        "scaleType": {
+          "name": "scaleType",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"major\""
+            }
+          }
+        },
+        "keySignature": {
+          "name": "keySignature",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeySignatureInfo"
+          },
+          "table": {
+            "type": {
+              "summary": "KeySignatureInfo"
+            }
+          }
+        },
+        "remaining": {
+          "name": "remaining",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "settings.duration"
+            }
+          }
+        },
+        "notesCompleted": {
+          "name": "notesCompleted",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "totalNotes": {
+          "name": "totalNotes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "20"
+            }
+          }
+        },
+        "correctCount": {
+          "name": "correctCount",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "wrongCount": {
+          "name": "wrongCount",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "countdown": {
+          "name": "countdown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "currentNote": {
+          "name": "currentNote",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StaffNoteData | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StaffNoteData | null | undefined"
+            }
+          }
+        },
+        "scale": {
+          "name": "scale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Scale"
+          },
+          "table": {
+            "type": {
+              "summary": "Scale"
+            }
+          }
+        },
+        "scaleChoices": {
+          "name": "scaleChoices",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "Scale[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Scale"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Scale[]"
+            }
+          }
+        },
+        "guessedScale": {
+          "name": "guessedScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Scale | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Scale | null | undefined"
+            }
+          }
+        },
+        "scaleGuessCorrect": {
+          "name": "scaleGuessCorrect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | null | undefined"
+            }
+          }
+        },
+        "onScaleGuess": {
+          "name": "onScaleGuess",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(scale: Scale) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(scale: Scale) => void"
+            }
+          }
+        },
+        "hideScaleInfo": {
+          "name": "hideScaleInfo",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

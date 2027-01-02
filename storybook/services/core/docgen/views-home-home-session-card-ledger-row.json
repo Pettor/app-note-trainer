@@ -1,0 +1,163 @@
+{
+  "components": {
+    "views-home-home-session-card-ledger-row": {
+      "id": "views-home-home-session-card-ledger-row",
+      "path": "../web/src/views/home/HomeSessionCardLedgerRow.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCardLedgerRow",
+        "exportName": "HomeSessionCardLedgerRow",
+        "filePath": "../web/src/views/home/HomeSessionCardLedgerRow.tsx",
+        "props": {
+          "ledgerLines": {
+            "name": "ledgerLines",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardLedgerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardLedgerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+              }
+            ]
+          },
+          "ledgerDepth": {
+            "name": "ledgerDepth",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 3",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "3"
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardLedgerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardLedgerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+              }
+            ]
+          },
+          "onLedgerLinesChange": {
+            "name": "onLedgerLinesChange",
+            "required": true,
+            "type": {
+              "name": "(value: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardLedgerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardLedgerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+              }
+            ]
+          },
+          "onLedgerDepthChange": {
+            "name": "onLedgerDepthChange",
+            "required": true,
+            "type": {
+              "name": "(value: LedgerDepth) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardLedgerRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardLedgerRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardLedgerRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "ledgerLines": {
+          "name": "ledgerLines",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "ledgerDepth": {
+          "name": "ledgerDepth",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "1 | 3",
+            "name": "enum",
+            "value": [
+              1,
+              3
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 3"
+            }
+          }
+        },
+        "onLedgerLinesChange": {
+          "name": "onLedgerLinesChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: boolean) => void"
+            }
+          }
+        },
+        "onLedgerDepthChange": {
+          "name": "onLedgerDepthChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: LedgerDepth) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: LedgerDepth) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

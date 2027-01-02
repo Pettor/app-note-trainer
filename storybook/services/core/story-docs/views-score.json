@@ -1,0 +1,558 @@
+{
+  "components": {
+    "views-score": {
+      "id": "views-score",
+      "name": "Component",
+      "path": "../web/src/views/score/ScoreView.stories.tsx",
+      "import": "import { ScoreView as Component } from './ScoreView';",
+      "stories": {
+        "views-score--default": {
+          "id": "views-score--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    staff=\"treble\"\n    keyName=\"G\"\n    scaleType=\"major\"\n    keySignature={{ type: \"sharp\", count: 1 }}\n    totalNotes={25}\n    correctCount={22}\n    misses={[\n      {\n        slot: 5,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: \"G\",\n        guessOctave: 4,\n        timeTaken: 4.8,\n      },\n      {\n        slot: 1,\n        correctStep: \"F\",\n        correctAccidental: \"natural\",\n        correctOctave: 4,\n        guessNote: \"A\",\n        guessOctave: 4,\n        timeTaken: 3.6,\n      },\n      {\n        slot: 9,\n        correctStep: \"G\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n      {\n        slot: 12,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n    ]}\n    totalTime={96.4}\n    fastestCorrect={0.8}\n    minSlot={-2}\n    maxSlot={14}\n    onExit={() => {}}\n    onPlayAgain={() => {}}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={22}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "misses",
+              "text": "\n    misses={[\n      {\n        slot: 5,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: \"G\",\n        guessOctave: 4,\n        timeTaken: 4.8,\n      },\n      {\n        slot: 1,\n        correctStep: \"F\",\n        correctAccidental: \"natural\",\n        correctOctave: 4,\n        guessNote: \"A\",\n        guessOctave: 4,\n        timeTaken: 3.6,\n      },\n      {\n        slot: 9,\n        correctStep: \"G\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n      {\n        slot: 12,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalTime",
+              "text": "\n    totalTime={96.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fastestCorrect",
+              "text": "\n    fastestCorrect={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minSlot",
+              "text": "\n    minSlot={-2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxSlot",
+              "text": "\n    maxSlot={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPlayAgain",
+              "text": "\n    onPlayAgain={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keyName",
+                "scaleType",
+                "keySignature",
+                "totalNotes",
+                "correctCount",
+                "misses",
+                "totalTime",
+                "fastestCorrect",
+                "minSlot",
+                "maxSlot",
+                "onExit",
+                "onPlayAgain"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-score--perfect": {
+          "id": "views-score--perfect",
+          "name": "Perfect",
+          "snippet": "const Perfect = () => (\n  <Component\n    staff=\"treble\"\n    keyName=\"G\"\n    scaleType=\"major\"\n    keySignature={{ type: \"sharp\", count: 1 }}\n    totalNotes={25}\n    correctCount={25}\n    misses={[]}\n    totalTime={72.1}\n    fastestCorrect={0.6}\n    minSlot={-2}\n    maxSlot={14}\n    onExit={() => {}}\n    onPlayAgain={() => {}}\n  />\n);",
+          "template": [
+            "const Perfect = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "misses",
+              "text": "\n    misses={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalTime",
+              "text": "\n    totalTime={72.1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fastestCorrect",
+              "text": "\n    fastestCorrect={0.6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minSlot",
+              "text": "\n    minSlot={-2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxSlot",
+              "text": "\n    maxSlot={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPlayAgain",
+              "text": "\n    onPlayAgain={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keyName",
+                "scaleType",
+                "keySignature",
+                "totalNotes",
+                "correctCount",
+                "misses",
+                "totalTime",
+                "fastestCorrect",
+                "minSlot",
+                "maxSlot",
+                "onExit",
+                "onPlayAgain"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-score--mobile": {
+          "id": "views-score--mobile",
+          "name": "Mobile",
+          "snippet": "const Mobile = () => (\n  <Component\n    staff=\"treble\"\n    keyName=\"G\"\n    scaleType=\"major\"\n    keySignature={{ type: \"sharp\", count: 1 }}\n    totalNotes={25}\n    correctCount={22}\n    misses={[\n      {\n        slot: 5,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: \"G\",\n        guessOctave: 4,\n        timeTaken: 4.8,\n      },\n      {\n        slot: 1,\n        correctStep: \"F\",\n        correctAccidental: \"natural\",\n        correctOctave: 4,\n        guessNote: \"A\",\n        guessOctave: 4,\n        timeTaken: 3.6,\n      },\n      {\n        slot: 9,\n        correctStep: \"G\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n      {\n        slot: 12,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n    ]}\n    totalTime={96.4}\n    fastestCorrect={0.8}\n    minSlot={-2}\n    maxSlot={14}\n    onExit={() => {}}\n    onPlayAgain={() => {}}\n  />\n);",
+          "template": [
+            "const Mobile = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={22}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "misses",
+              "text": "\n    misses={[\n      {\n        slot: 5,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: \"G\",\n        guessOctave: 4,\n        timeTaken: 4.8,\n      },\n      {\n        slot: 1,\n        correctStep: \"F\",\n        correctAccidental: \"natural\",\n        correctOctave: 4,\n        guessNote: \"A\",\n        guessOctave: 4,\n        timeTaken: 3.6,\n      },\n      {\n        slot: 9,\n        correctStep: \"G\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n      {\n        slot: 12,\n        correctStep: \"C\",\n        correctAccidental: \"natural\",\n        correctOctave: 5,\n        guessNote: null,\n        guessOctave: null,\n        timeTaken: 5.0,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalTime",
+              "text": "\n    totalTime={96.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fastestCorrect",
+              "text": "\n    fastestCorrect={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minSlot",
+              "text": "\n    minSlot={-2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxSlot",
+              "text": "\n    maxSlot={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPlayAgain",
+              "text": "\n    onPlayAgain={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keyName",
+                "scaleType",
+                "keySignature",
+                "totalNotes",
+                "correctCount",
+                "misses",
+                "totalTime",
+                "fastestCorrect",
+                "minSlot",
+                "maxSlot",
+                "onExit",
+                "onPlayAgain"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-score--mobile-perfect": {
+          "id": "views-score--mobile-perfect",
+          "name": "Mobile Perfect",
+          "snippet": "const MobilePerfect = () => (\n  <Component\n    staff=\"treble\"\n    keyName=\"G\"\n    scaleType=\"major\"\n    keySignature={{ type: \"sharp\", count: 1 }}\n    totalNotes={25}\n    correctCount={25}\n    misses={[]}\n    totalTime={72.1}\n    fastestCorrect={0.6}\n    minSlot={-2}\n    maxSlot={14}\n    onExit={() => {}}\n    onPlayAgain={() => {}}\n  />\n);",
+          "template": [
+            "const MobilePerfect = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"G\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "misses",
+              "text": "\n    misses={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalTime",
+              "text": "\n    totalTime={72.1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fastestCorrect",
+              "text": "\n    fastestCorrect={0.6}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minSlot",
+              "text": "\n    minSlot={-2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxSlot",
+              "text": "\n    maxSlot={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPlayAgain",
+              "text": "\n    onPlayAgain={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keyName",
+                "scaleType",
+                "keySignature",
+                "totalNotes",
+                "correctCount",
+                "misses",
+                "totalTime",
+                "fastestCorrect",
+                "minSlot",
+                "maxSlot",
+                "onExit",
+                "onPlayAgain"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-score--bass-clef": {
+          "id": "views-score--bass-clef",
+          "name": "Bass Clef",
+          "snippet": "const BassClef = () => (\n  <Component\n    staff=\"bass\"\n    keyName=\"F\"\n    scaleType=\"major\"\n    keySignature={{ type: \"flat\", count: 1 }}\n    totalNotes={25}\n    correctCount={19}\n    misses={[\n      {\n        slot: 4,\n        correctStep: \"D\",\n        correctAccidental: \"natural\",\n        correctOctave: 3,\n        guessNote: \"C\",\n        guessOctave: 3,\n        timeTaken: 4.2,\n      },\n    ]}\n    totalTime={84.7}\n    fastestCorrect={0.8}\n    minSlot={0}\n    maxSlot={8}\n    onExit={() => {}}\n    onPlayAgain={() => {}}\n  />\n);",
+          "template": [
+            "const BassClef = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"bass\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyName",
+              "text": "\n    keyName=\"F\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scaleType",
+              "text": "\n    scaleType=\"major\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"flat\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalNotes",
+              "text": "\n    totalNotes={25}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "correctCount",
+              "text": "\n    correctCount={19}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "misses",
+              "text": "\n    misses={[\n      {\n        slot: 4,\n        correctStep: \"D\",\n        correctAccidental: \"natural\",\n        correctOctave: 3,\n        guessNote: \"C\",\n        guessOctave: 3,\n        timeTaken: 4.2,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "totalTime",
+              "text": "\n    totalTime={84.7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fastestCorrect",
+              "text": "\n    fastestCorrect={0.8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minSlot",
+              "text": "\n    minSlot={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxSlot",
+              "text": "\n    maxSlot={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExit",
+              "text": "\n    onExit={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPlayAgain",
+              "text": "\n    onPlayAgain={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keyName",
+                "scaleType",
+                "keySignature",
+                "totalNotes",
+                "correctCount",
+                "misses",
+                "totalTime",
+                "fastestCorrect",
+                "minSlot",
+                "maxSlot",
+                "onExit",
+                "onPlayAgain"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

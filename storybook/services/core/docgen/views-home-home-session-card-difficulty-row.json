@@ -1,0 +1,110 @@
+{
+  "components": {
+    "views-home-home-session-card-difficulty-row": {
+      "id": "views-home-home-session-card-difficulty-row",
+      "path": "../web/src/views/home/HomeSessionCardDifficultyRow.stories.tsx",
+      "name": "HomeSessionCardDifficultyRow",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCardDifficultyRow",
+        "exportName": "HomeSessionCardDifficultyRow",
+        "filePath": "../web/src/views/home/HomeSessionCardDifficultyRow.tsx",
+        "props": {
+          "difficulty": {
+            "name": "difficulty",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"low\" | \"medium\" | \"high\" | \"pro\" | \"custom\"",
+              "value": [
+                {
+                  "value": "\"low\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"high\""
+                },
+                {
+                  "value": "\"pro\""
+                },
+                {
+                  "value": "\"custom\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardDifficultyRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardDifficultyRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardDifficultyRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardDifficultyRow.tsx"
+              }
+            ]
+          },
+          "onDifficultyChange": {
+            "name": "onDifficultyChange",
+            "required": true,
+            "type": {
+              "name": "(value: Difficulty) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeSessionCardDifficultyRowProps",
+              "fileName": "../web/src/views/home/HomeSessionCardDifficultyRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeSessionCardDifficultyRowProps",
+                "fileName": "../web/src/views/home/HomeSessionCardDifficultyRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "difficulty": {
+          "name": "difficulty",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"low\" | \"medium\" | \"high\" | \"pro\" | \"custom\"",
+            "name": "enum",
+            "value": [
+              "low",
+              "medium",
+              "high",
+              "pro",
+              "custom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"low\" | \"medium\" | \"high\" | \"pro\" | \"custom\""
+            }
+          }
+        },
+        "onDifficultyChange": {
+          "name": "onDifficultyChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: Difficulty) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: Difficulty) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

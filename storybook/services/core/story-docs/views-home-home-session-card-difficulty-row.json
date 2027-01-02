@@ -1,0 +1,141 @@
+{
+  "components": {
+    "views-home-home-session-card-difficulty-row": {
+      "id": "views-home-home-session-card-difficulty-row",
+      "name": "HomeSessionCardDifficultyRow",
+      "path": "../web/src/views/home/HomeSessionCardDifficultyRow.stories.tsx",
+      "import": "import { HomeSessionCardDifficultyRow } from './HomeSessionCardDifficultyRow';",
+      "stories": {
+        "views-home-home-session-card-difficulty-row--low": {
+          "id": "views-home-home-session-card-difficulty-row--low",
+          "name": "Low",
+          "snippet": "const Low = () => (\n  <HomeSessionCardDifficultyRow\n    onDifficultyChange={() => {}}\n    difficulty=\"low\"\n  />\n);",
+          "template": [
+            "const Low = () => (\n  <HomeSessionCardDifficultyRow",
+            {
+              "kind": "attr",
+              "arg": "onDifficultyChange",
+              "text": "\n    onDifficultyChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "difficulty",
+              "text": "\n    difficulty=\"low\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onDifficultyChange",
+                "difficulty"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-difficulty-row--medium": {
+          "id": "views-home-home-session-card-difficulty-row--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => (\n  <HomeSessionCardDifficultyRow\n    onDifficultyChange={() => {}}\n    difficulty=\"medium\"\n  />\n);",
+          "template": [
+            "const Medium = () => (\n  <HomeSessionCardDifficultyRow",
+            {
+              "kind": "attr",
+              "arg": "onDifficultyChange",
+              "text": "\n    onDifficultyChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "difficulty",
+              "text": "\n    difficulty=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onDifficultyChange",
+                "difficulty"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-difficulty-row--high": {
+          "id": "views-home-home-session-card-difficulty-row--high",
+          "name": "High",
+          "snippet": "const High = () => (\n  <HomeSessionCardDifficultyRow\n    onDifficultyChange={() => {}}\n    difficulty=\"high\"\n  />\n);",
+          "template": [
+            "const High = () => (\n  <HomeSessionCardDifficultyRow",
+            {
+              "kind": "attr",
+              "arg": "onDifficultyChange",
+              "text": "\n    onDifficultyChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "difficulty",
+              "text": "\n    difficulty=\"high\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onDifficultyChange",
+                "difficulty"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-home-home-session-card-difficulty-row--custom": {
+          "id": "views-home-home-session-card-difficulty-row--custom",
+          "name": "Custom",
+          "snippet": "const Custom = () => (\n  <HomeSessionCardDifficultyRow\n    onDifficultyChange={() => {}}\n    difficulty=\"custom\"\n  />\n);",
+          "template": [
+            "const Custom = () => (\n  <HomeSessionCardDifficultyRow",
+            {
+              "kind": "attr",
+              "arg": "onDifficultyChange",
+              "text": "\n    onDifficultyChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "difficulty",
+              "text": "\n    difficulty=\"custom\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onDifficultyChange",
+                "difficulty"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

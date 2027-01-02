@@ -1,0 +1,1079 @@
+{
+  "components": {
+    "display-sheet-music-staff": {
+      "id": "display-sheet-music-staff",
+      "name": "Component",
+      "path": "../web/src/components/display/sheet-music-staff/SheetMusicStaff.stories.tsx",
+      "import": "import { SheetMusicStaff as Component } from './SheetMusicStaff';",
+      "stories": {
+        "display-sheet-music-staff--treble-clef": {
+          "id": "display-sheet-music-staff--treble-clef",
+          "name": "Treble Clef",
+          "snippet": "const TrebleClef = () => <Component staff=\"treble\" />;",
+          "template": [
+            "const TrebleClef = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-sheet-music-staff--bass-clef": {
+          "id": "display-sheet-music-staff--bass-clef",
+          "name": "Bass Clef",
+          "snippet": "const BassClef = () => <Component staff=\"bass\" />;",
+          "template": [
+            "const BassClef = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"bass\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-sheet-music-staff--desktop": {
+          "id": "display-sheet-music-staff--desktop",
+          "name": "Desktop",
+          "snippet": "const Desktop = () => <Component staff=\"treble\" />;",
+          "template": [
+            "const Desktop = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-sheet-music-staff--phone": {
+          "id": "display-sheet-music-staff--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component staff=\"treble\" />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-sheet-music-staff--bass-phone": {
+          "id": "display-sheet-music-staff--bass-phone",
+          "name": "Bass Phone",
+          "snippet": "const BassPhone = () => <Component staff=\"bass\" />;",
+          "template": [
+            "const BassPhone = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"bass\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-sheet-music-staff--with-note": {
+          "id": "display-sheet-music-staff--with-note",
+          "name": "With Note",
+          "snippet": "const WithNote = () => (\n  <Component staff=\"treble\" notes={[{ slot: 4, type: \"whole\" }]} />\n);",
+          "template": [
+            "const WithNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": " notes={[{ slot: 4, type: \"whole\" }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "display-sheet-music-staff--with-ledger-note": {
+          "id": "display-sheet-music-staff--with-ledger-note",
+          "name": "With Ledger Note",
+          "snippet": "const WithLedgerNote = () => (\n  <Component staff=\"treble\" notes={[{ slot: -2, type: \"whole\" }]} />\n);",
+          "template": [
+            "const WithLedgerNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": " notes={[{ slot: -2, type: \"whole\" }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "display-sheet-music-staff--quarter-note": {
+          "id": "display-sheet-music-staff--quarter-note",
+          "name": "Quarter Note",
+          "snippet": "const QuarterNote = () => (\n  <Component staff=\"treble\" notes={[{ slot: 2, type: \"quarter\" }]} />\n);",
+          "template": [
+            "const QuarterNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": " notes={[{ slot: 2, type: \"quarter\" }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "display-sheet-music-staff--quarter-note-high": {
+          "id": "display-sheet-music-staff--quarter-note-high",
+          "name": "Quarter Note High",
+          "snippet": "const QuarterNoteHigh = () => (\n  <Component staff=\"treble\" notes={[{ slot: 6, type: \"quarter\" }]} />\n);",
+          "template": [
+            "const QuarterNoteHigh = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": " notes={[{ slot: 6, type: \"quarter\" }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "display-sheet-music-staff--phone-with-note": {
+          "id": "display-sheet-music-staff--phone-with-note",
+          "name": "Phone With Note",
+          "snippet": "const PhoneWithNote = () => (\n  <Component staff=\"treble\" notes={[{ slot: 2, type: \"quarter\" }]} />\n);",
+          "template": [
+            "const PhoneWithNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": " staff=\"treble\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": " notes={[{ slot: 2, type: \"quarter\" }]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "display-sheet-music-staff--active-note": {
+          "id": "display-sheet-music-staff--active-note",
+          "name": "Active Note",
+          "snippet": "const ActiveNote = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: 4, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const ActiveNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 4, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--active-note-ledger": {
+          "id": "display-sheet-music-staff--active-note-ledger",
+          "name": "Active Note Ledger",
+          "snippet": "const ActiveNoteLedger = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: -2, type: \"whole\", active: true }]}\n  />\n);",
+          "template": [
+            "const ActiveNoteLedger = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: -2, type: \"whole\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--treble-ledger-lowest": {
+          "id": "display-sheet-music-staff--treble-ledger-lowest",
+          "name": "Treble Ledger Lowest",
+          "snippet": "const TrebleLedgerLowest = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: -6, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const TrebleLedgerLowest = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: -6, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--treble-ledger-highest": {
+          "id": "display-sheet-music-staff--treble-ledger-highest",
+          "name": "Treble Ledger Highest",
+          "snippet": "const TrebleLedgerHighest = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: 14, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const TrebleLedgerHighest = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 14, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--bass-ledger-lowest": {
+          "id": "display-sheet-music-staff--bass-ledger-lowest",
+          "name": "Bass Ledger Lowest",
+          "snippet": "const BassLedgerLowest = () => (\n  <Component\n    staff=\"bass\"\n    notes={[{ slot: -6, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const BassLedgerLowest = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"bass\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: -6, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--bass-ledger-highest": {
+          "id": "display-sheet-music-staff--bass-ledger-highest",
+          "name": "Bass Ledger Highest",
+          "snippet": "const BassLedgerHighest = () => (\n  <Component\n    staff=\"bass\"\n    notes={[{ slot: 14, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const BassLedgerHighest = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"bass\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 14, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--phone-treble-ledger-lowest": {
+          "id": "display-sheet-music-staff--phone-treble-ledger-lowest",
+          "name": "Phone Treble Ledger Lowest",
+          "snippet": "const PhoneTrebleLedgerLowest = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: -6, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const PhoneTrebleLedgerLowest = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: -6, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--phone-treble-ledger-highest": {
+          "id": "display-sheet-music-staff--phone-treble-ledger-highest",
+          "name": "Phone Treble Ledger Highest",
+          "snippet": "const PhoneTrebleLedgerHighest = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: 14, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const PhoneTrebleLedgerHighest = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 14, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--sharp-note": {
+          "id": "display-sheet-music-staff--sharp-note",
+          "name": "Sharp Note",
+          "snippet": "const SharpNote = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: 1, type: \"quarter\", accidental: \"sharp\", active: true }]}\n  />\n);",
+          "template": [
+            "const SharpNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 1, type: \"quarter\", accidental: \"sharp\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--phone-sharp-note": {
+          "id": "display-sheet-music-staff--phone-sharp-note",
+          "name": "Phone Sharp Note",
+          "snippet": "const PhoneSharpNote = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: 1, type: \"quarter\", accidental: \"sharp\", active: true }]}\n  />\n);",
+          "template": [
+            "const PhoneSharpNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 1, type: \"quarter\", accidental: \"sharp\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--flat-note": {
+          "id": "display-sheet-music-staff--flat-note",
+          "name": "Flat Note",
+          "snippet": "const FlatNote = () => (\n  <Component\n    staff=\"treble\"\n    notes={[{ slot: 4, type: \"quarter\", accidental: \"flat\", active: true }]}\n  />\n);",
+          "template": [
+            "const FlatNote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 4, type: \"quarter\", accidental: \"flat\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-one-sharp-treble": {
+          "id": "display-sheet-music-staff--key-sig-one-sharp-treble",
+          "name": "Key Sig One Sharp Treble",
+          "snippet": "const KeySigOneSharpTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"sharp\", count: 1 }}\n    notes={[{ slot: 2, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigOneSharpTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 2, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-two-sharps-treble": {
+          "id": "display-sheet-music-staff--key-sig-two-sharps-treble",
+          "name": "Key Sig Two Sharps Treble",
+          "snippet": "const KeySigTwoSharpsTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"sharp\", count: 2 }}\n    notes={[{ slot: 6, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigTwoSharpsTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 6, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-three-sharps-treble": {
+          "id": "display-sheet-music-staff--key-sig-three-sharps-treble",
+          "name": "Key Sig Three Sharps Treble",
+          "snippet": "const KeySigThreeSharpsTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"sharp\", count: 3 }}\n    notes={[{ slot: 3, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigThreeSharpsTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 3 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 3, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-four-sharps-treble": {
+          "id": "display-sheet-music-staff--key-sig-four-sharps-treble",
+          "name": "Key Sig Four Sharps Treble",
+          "snippet": "const KeySigFourSharpsTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"sharp\", count: 4 }}\n    notes={[{ slot: 7, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigFourSharpsTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 4 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 7, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-one-flat-treble": {
+          "id": "display-sheet-music-staff--key-sig-one-flat-treble",
+          "name": "Key Sig One Flat Treble",
+          "snippet": "const KeySigOneFlatTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"flat\", count: 1 }}\n    notes={[{ slot: 5, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigOneFlatTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"flat\", count: 1 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 5, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-two-flats-treble": {
+          "id": "display-sheet-music-staff--key-sig-two-flats-treble",
+          "name": "Key Sig Two Flats Treble",
+          "snippet": "const KeySigTwoFlatsTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"flat\", count: 2 }}\n    notes={[{ slot: 4, type: \"quarter\", accidental: \"flat\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigTwoFlatsTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"flat\", count: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 4, type: \"quarter\", accidental: \"flat\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-three-flats-treble": {
+          "id": "display-sheet-music-staff--key-sig-three-flats-treble",
+          "name": "Key Sig Three Flats Treble",
+          "snippet": "const KeySigThreeFlatsTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"flat\", count: 3 }}\n    notes={[{ slot: 7, type: \"quarter\", accidental: \"flat\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigThreeFlatsTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"flat\", count: 3 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 7, type: \"quarter\", accidental: \"flat\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-four-flats-treble": {
+          "id": "display-sheet-music-staff--key-sig-four-flats-treble",
+          "name": "Key Sig Four Flats Treble",
+          "snippet": "const KeySigFourFlatsTreble = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"flat\", count: 4 }}\n    notes={[{ slot: 3, type: \"quarter\", accidental: \"flat\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigFourFlatsTreble = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"flat\", count: 4 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 3, type: \"quarter\", accidental: \"flat\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-two-sharps-bass": {
+          "id": "display-sheet-music-staff--key-sig-two-sharps-bass",
+          "name": "Key Sig Two Sharps Bass",
+          "snippet": "const KeySigTwoSharpsBass = () => (\n  <Component\n    staff=\"bass\"\n    keySignature={{ type: \"sharp\", count: 2 }}\n    notes={[{ slot: 4, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigTwoSharpsBass = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"bass\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 4, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--key-sig-two-flats-bass": {
+          "id": "display-sheet-music-staff--key-sig-two-flats-bass",
+          "name": "Key Sig Two Flats Bass",
+          "snippet": "const KeySigTwoFlatsBass = () => (\n  <Component\n    staff=\"bass\"\n    keySignature={{ type: \"flat\", count: 2 }}\n    notes={[{ slot: 3, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const KeySigTwoFlatsBass = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"bass\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"flat\", count: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 3, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sheet-music-staff--phone-key-signature": {
+          "id": "display-sheet-music-staff--phone-key-signature",
+          "name": "Phone Key Signature",
+          "snippet": "const PhoneKeySignature = () => (\n  <Component\n    staff=\"treble\"\n    keySignature={{ type: \"sharp\", count: 3 }}\n    notes={[{ slot: 4, type: \"quarter\", active: true }]}\n  />\n);",
+          "template": [
+            "const PhoneKeySignature = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "staff",
+              "text": "\n    staff=\"treble\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keySignature",
+              "text": "\n    keySignature={{ type: \"sharp\", count: 3 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[{ slot: 4, type: \"quarter\", active: true }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "staff",
+                "keySignature",
+                "notes"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

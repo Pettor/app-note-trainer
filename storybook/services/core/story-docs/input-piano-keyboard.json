@@ -1,0 +1,337 @@
+{
+  "components": {
+    "input-piano-keyboard": {
+      "id": "input-piano-keyboard",
+      "name": "Component",
+      "path": "../web/src/components/input/piano-keyboard/PianoKeyboard.stories.tsx",
+      "import": "import { PianoKeyboard as Component } from './PianoKeyboard';",
+      "stories": {
+        "input-piano-keyboard--default": {
+          "id": "input-piano-keyboard--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Component onKeyPress={() => {}} />;",
+          "template": [
+            "const Default = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-piano-keyboard--highlighted-white-key": {
+          "id": "input-piano-keyboard--highlighted-white-key",
+          "name": "Highlighted White Key",
+          "snippet": "const HighlightedWhiteKey = () => (\n  <Component onKeyPress={() => {}} highlightedKey=\"C4\" />\n);",
+          "template": [
+            "const HighlightedWhiteKey = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "highlightedKey",
+              "text": " highlightedKey=\"C4\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress",
+                "highlightedKey"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-piano-keyboard--highlighted-black-key": {
+          "id": "input-piano-keyboard--highlighted-black-key",
+          "name": "Highlighted Black Key",
+          "snippet": "const HighlightedBlackKey = () => (\n  <Component onKeyPress={() => {}} highlightedKey=\"F#4\" />\n);",
+          "template": [
+            "const HighlightedBlackKey = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "highlightedKey",
+              "text": " highlightedKey=\"F#4\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress",
+                "highlightedKey"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-piano-keyboard--highlighted-upper-octave": {
+          "id": "input-piano-keyboard--highlighted-upper-octave",
+          "name": "Highlighted Upper Octave",
+          "snippet": "const HighlightedUpperOctave = () => (\n  <Component onKeyPress={() => {}} highlightedKey=\"A5\" />\n);",
+          "template": [
+            "const HighlightedUpperOctave = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "highlightedKey",
+              "text": " highlightedKey=\"A5\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress",
+                "highlightedKey"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-piano-keyboard--desktop": {
+          "id": "input-piano-keyboard--desktop",
+          "name": "Desktop",
+          "snippet": "const Desktop = () => <Component onKeyPress={() => {}} />;",
+          "template": [
+            "const Desktop = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-piano-keyboard--phone": {
+          "id": "input-piano-keyboard--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component onKeyPress={() => {}} />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-piano-keyboard--phone-highlighted": {
+          "id": "input-piano-keyboard--phone-highlighted",
+          "name": "Phone Highlighted",
+          "snippet": "const PhoneHighlighted = () => (\n  <Component onKeyPress={() => {}} highlightedKey=\"G4\" />\n);",
+          "template": [
+            "const PhoneHighlighted = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "highlightedKey",
+              "text": " highlightedKey=\"G4\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress",
+                "highlightedKey"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-piano-keyboard--keyboard-renders": {
+          "id": "input-piano-keyboard--keyboard-renders",
+          "name": "Keyboard Renders",
+          "snippet": "const KeyboardRenders = () => <Component onKeyPress={() => {}} />;",
+          "template": [
+            "const KeyboardRenders = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-piano-keyboard--press-white-key": {
+          "id": "input-piano-keyboard--press-white-key",
+          "name": "Press White Key",
+          "snippet": "const PressWhiteKey = () => {\n  const [lastKey, setLastKey] = useState<string | null>(null);\n  return (\n    <div>\n      <Component {...defaultArgs} onKeyPress={(key) => setLastKey(key.label)} />\n      <div data-testid=\"piano-keyboard__result\">{lastKey ?? \"none\"}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const PressWhiteKey = () => {\n  const [lastKey, setLastKey] = useState<string | null>(null);\n  return (\n    <div>\n      <Component {...defaultArgs} onKeyPress={(key) => setLastKey(key.label)} />\n      <div data-testid=\"piano-keyboard__result\">{lastKey ?? \"none\"}</div>\n    </div>\n  );\n};"
+          ]
+        },
+        "input-piano-keyboard--press-black-key": {
+          "id": "input-piano-keyboard--press-black-key",
+          "name": "Press Black Key",
+          "snippet": "const PressBlackKey = () => {\n  const [lastKey, setLastKey] = useState<string | null>(null);\n  return (\n    <div>\n      <Component {...defaultArgs} onKeyPress={(key) => setLastKey(key.label)} />\n      <div data-testid=\"piano-keyboard__result\">{lastKey ?? \"none\"}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const PressBlackKey = () => {\n  const [lastKey, setLastKey] = useState<string | null>(null);\n  return (\n    <div>\n      <Component {...defaultArgs} onKeyPress={(key) => setLastKey(key.label)} />\n      <div data-testid=\"piano-keyboard__result\">{lastKey ?? \"none\"}</div>\n    </div>\n  );\n};"
+          ]
+        },
+        "input-piano-keyboard--press-key-returns-note-data": {
+          "id": "input-piano-keyboard--press-key-returns-note-data",
+          "name": "Press Key Returns Note Data",
+          "snippet": "const PressKeyReturnsNoteData = () => {\n  const [result, setResult] = useState<string | null>(null);\n  return (\n    <div>\n      <Component\n        {...defaultArgs}\n        onKeyPress={(key) => setResult(`${key.note}|${key.octave}|${key.isBlack ? \"black\" : \"white\"}`)}\n      />\n      <div data-testid=\"piano-keyboard__result\">{result ?? \"none\"}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const PressKeyReturnsNoteData = () => {\n  const [result, setResult] = useState<string | null>(null);\n  return (\n    <div>\n      <Component\n        {...defaultArgs}\n        onKeyPress={(key) => setResult(`${key.note}|${key.octave}|${key.isBlack ? \"black\" : \"white\"}`)}\n      />\n      <div data-testid=\"piano-keyboard__result\">{result ?? \"none\"}</div>\n    </div>\n  );\n};"
+          ]
+        },
+        "input-piano-keyboard--highlighted-key-marked": {
+          "id": "input-piano-keyboard--highlighted-key-marked",
+          "name": "Highlighted Key Marked",
+          "snippet": "const HighlightedKeyMarked = () => (\n  <Component onKeyPress={() => {}} highlightedKey=\"C4\" />\n);",
+          "template": [
+            "const HighlightedKeyMarked = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "highlightedKey",
+              "text": " highlightedKey=\"C4\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress",
+                "highlightedKey"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-piano-keyboard--highlighted-black-key-marked": {
+          "id": "input-piano-keyboard--highlighted-black-key-marked",
+          "name": "Highlighted Black Key Marked",
+          "snippet": "const HighlightedBlackKeyMarked = () => (\n  <Component onKeyPress={() => {}} highlightedKey=\"F#4\" />\n);",
+          "template": [
+            "const HighlightedBlackKeyMarked = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "onKeyPress",
+              "text": " onKeyPress={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "highlightedKey",
+              "text": " highlightedKey=\"F#4\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onKeyPress",
+                "highlightedKey"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-piano-keyboard--multiple-key-presses": {
+          "id": "input-piano-keyboard--multiple-key-presses",
+          "name": "Multiple Key Presses",
+          "snippet": "const MultipleKeyPresses = () => {\n  const [keys, setKeys] = useState<string[]>([]);\n  return (\n    <div>\n      <Component {...defaultArgs} onKeyPress={(key) => setKeys((prev) => [...prev, key.label])} />\n      <div data-testid=\"piano-keyboard__result\">{keys.join(\",\") || \"none\"}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const MultipleKeyPresses = () => {\n  const [keys, setKeys] = useState<string[]>([]);\n  return (\n    <div>\n      <Component {...defaultArgs} onKeyPress={(key) => setKeys((prev) => [...prev, key.label])} />\n      <div data-testid=\"piano-keyboard__result\">{keys.join(\",\") || \"none\"}</div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,189 @@
+{
+  "components": {
+    "display-music-glyph": {
+      "id": "display-music-glyph",
+      "name": "MusicGlyph",
+      "path": "../web/src/components/display/music-glyph/MusicGlyph.stories.tsx",
+      "import": "import { MusicGlyph } from './MusicGlyph';",
+      "stories": {
+        "display-music-glyph--g-clef": {
+          "id": "display-music-glyph--g-clef",
+          "name": "G Clef",
+          "snippet": "const GClef = () => <MusicGlyph glyph=\"gClef\" size={64} />;",
+          "template": [
+            "const GClef = () => <MusicGlyph",
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": " glyph=\"gClef\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={64}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "glyph",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-music-glyph--f-clef": {
+          "id": "display-music-glyph--f-clef",
+          "name": "F Clef",
+          "snippet": "const FClef = () => <MusicGlyph glyph=\"fClef\" size={64} />;",
+          "template": [
+            "const FClef = () => <MusicGlyph",
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": " glyph=\"fClef\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={64}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "glyph",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-music-glyph--whole-note": {
+          "id": "display-music-glyph--whole-note",
+          "name": "Whole Note",
+          "snippet": "const WholeNote = () => <MusicGlyph glyph=\"noteheadWhole\" size={64} />;",
+          "template": [
+            "const WholeNote = () => <MusicGlyph",
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": " glyph=\"noteheadWhole\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={64}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "glyph",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-music-glyph--half-note": {
+          "id": "display-music-glyph--half-note",
+          "name": "Half Note",
+          "snippet": "const HalfNote = () => <MusicGlyph glyph=\"noteheadHalf\" size={64} />;",
+          "template": [
+            "const HalfNote = () => <MusicGlyph",
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": " glyph=\"noteheadHalf\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={64}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "glyph",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-music-glyph--quarter-note": {
+          "id": "display-music-glyph--quarter-note",
+          "name": "Quarter Note",
+          "snippet": "const QuarterNote = () => <MusicGlyph glyph=\"noteheadBlack\" size={64} />;",
+          "template": [
+            "const QuarterNote = () => <MusicGlyph",
+            {
+              "kind": "attr",
+              "arg": "glyph",
+              "text": " glyph=\"noteheadBlack\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={64}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "glyph",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-music-glyph--gallery": {
+          "id": "display-music-glyph--gallery",
+          "name": "Gallery",
+          "snippet": "const Gallery = () => <GlyphGalleryStory />;",
+          "template": [
+            "const Gallery = () => <GlyphGalleryStory />;"
+          ]
+        },
+        "display-music-glyph--size-scale": {
+          "id": "display-music-glyph--size-scale",
+          "name": "Size Scale",
+          "snippet": "const SizeScale = () => <SizeScaleStory />;",
+          "template": [
+            "const SizeScale = () => <SizeScaleStory />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

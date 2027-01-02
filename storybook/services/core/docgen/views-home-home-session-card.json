@@ -1,0 +1,17 @@
+{
+  "components": {
+    "views-home-home-session-card": {
+      "id": "views-home-home-session-card",
+      "path": "../web/src/views/home/HomeSessionCard.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeSessionCard",
+        "exportName": "HomeSessionCard",
+        "filePath": "../web/src/views/home/HomeSessionCard.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
